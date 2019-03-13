@@ -1,5 +1,3 @@
-# Paragon Roadmap
-
 The current status and upcoming milestones for Paragon.
 
 ## Phase 1: Project Tune Up
